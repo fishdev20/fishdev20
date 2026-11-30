@@ -105,26 +105,26 @@ I am a Software Engineer in Helsinki, Finland, focused on building reliable web,
 <!-- Auto-updated by readme.py. Keep START/END markers unchanged. -->
 <!-- TOP_LANGUAGES:START -->
 <pre>
-TypeScript   [█████████████████░░░] 84.22%
-JavaScript   [█░░░░░░░░░░░░░░░░░░░] 6.16%
-CSS          [█░░░░░░░░░░░░░░░░░░░] 4.29%
-SCSS         [░░░░░░░░░░░░░░░░░░░░] 2.21%
-Python       [░░░░░░░░░░░░░░░░░░░░] 1.77%
-HTML         [░░░░░░░░░░░░░░░░░░░░] 0.42%
-Java         [░░░░░░░░░░░░░░░░░░░░] 0.41%
-PLpgSQL      [░░░░░░░░░░░░░░░░░░░░] 0.29%
-EJS          [░░░░░░░░░░░░░░░░░░░░] 0.18%
-Go           [░░░░░░░░░░░░░░░░░░░░] 0.03%
+TypeScript   [█████████████████░░░] 84.72%
+JavaScript   [█░░░░░░░░░░░░░░░░░░░] 5.68%
+CSS          [█░░░░░░░░░░░░░░░░░░░] 3.23%
+SCSS         [█░░░░░░░░░░░░░░░░░░░] 2.65%
+Python       [░░░░░░░░░░░░░░░░░░░░] 2.12%
+HTML         [░░░░░░░░░░░░░░░░░░░░] 0.49%
+Java         [░░░░░░░░░░░░░░░░░░░░] 0.49%
+PLpgSQL      [░░░░░░░░░░░░░░░░░░░░] 0.35%
+EJS          [░░░░░░░░░░░░░░░░░░░░] 0.22%
+Go           [░░░░░░░░░░░░░░░░░░░░] 0.04%
 </pre>
 <!-- TOP_LANGUAGES:END -->
 
 <!-- Auto-updated by readme.py. Keep START/END markers unchanged. -->
 <!-- PROFILE_STATS:START -->
 <pre>
-📦 Public Repos: 52
+📦 Public Repos: 51
 👥 Followers: 1
 ➡️ Following: 0
-⭐ Repo Stars: 52
+⭐ Repo Stars: 50
 🍴 Repo Forks: 1
 </pre>
 <!-- PROFILE_STATS:END -->
